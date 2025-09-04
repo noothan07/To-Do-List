@@ -1,0 +1,167 @@
+.Main-body{
+  min-height: 100vh;
+background-image: radial-gradient( circle farthest-corner at 10% 80%,  rgba(214,40,40,1) 0%, rgba(255,195,0,1) 90% );
+  font-family: poppins;
+  -webkit-tap-highlight-color: transparent;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.todoList-container{
+  width: 400px;
+  height: 600px;
+  background-color: rgba(255, 232, 190, 0.763);
+  border-radius: 25px;
+  box-shadow: 3px 10px 15px rgba(0, 0, 0, 0.564);
+  padding: 5px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(0, 0, 0, 0.744);
+  overflow: hidden;
+  
+}
+h3 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  padding-top: 10px;
+  margin-bottom: 20px;
+}
+.todo-list-input{
+  width: 100%;
+  border: 1.5px solid rgba(0, 0, 0, 0.256);
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+.form-control{
+  border-radius: 15px 0px 0px 15px;
+}
+.form-control:focus{
+  box-shadow: none;
+}
+#button{
+  cursor: pointer;
+  border-radius: 0px 15px 15px 0px;
+  background-color:rgb(88, 155, 255);
+  border: none;
+  color: white;
+  font-size:15px;
+  transition: all 0.3s ease;
+}
+#button:active{
+  background-color: rgb(75, 109, 221);
+}
+.task-list{
+  width: 98%;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  padding-left: 7px;
+  padding-top: 5px;
+}
+.task-list li{
+  border: 1px solid rgba(255, 255, 255, 0.418);
+  background-color: #ffdfb6;
+  padding: 5px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.728);
+}
+
+.task-list li {background-image: linear-gradient(to right, #FF4E50 0%, #F9D423  51%, #FF4E50  100%)}
+.task-list li {
+  transition: 0.5s;
+  background-size: 200% auto;            
+  border-radius: 10px;
+  display: block;
+}
+
+.task-list li:hover {
+  background-position: right center; /* change the direction of the change here */
+  text-decoration: none;
+}
+.tasks {
+  max-height: 426px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tasks::-webkit-scrollbar {
+  display: none;
+}
+.task-buttons {
+  display: flex;
+  flex-direction: column; /* buttons stacked vertically */
+  gap: 6px;
+}
+.task-buttons .btn {
+  min-width: 90px;  /* fixed width */
+  text-align: center;
+}
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* align buttons at top */
+  gap: 10px;
+}
+.task-text {
+  flex: 1;
+  min-width: 0; /* important: allows wrapping inside flex */
+  word-break: break-word; /* breaks long continuous text */
+  white-space: normal; /* allow multiple lines */
+}
+.task span {
+  flex: 1;
+  word-wrap: break-word;     /* Break long words */
+  overflow-wrap: break-word; /* Modern standard */
+  white-space: normal;       /* Allow wrapping */
+}
+
+.btn-grad {background-image: linear-gradient(to right, #56ab2f 0%, #a8e063  51%, #56ab2f  100%)}
+.btn-grad {
+  border: 1px solid rgba(255, 255, 255, 0.717);
+  text-align: center;
+  padding: 3px;
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.731);
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;            
+  display: block;
+  border-radius: 5px;
+}
+
+.btn-grad:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #fff;
+  text-decoration: none;
+}
+.btn-grad1 {background-image: linear-gradient(to right, #ff0000 0%, #9c0000  51%, #ff0000  100%)}
+.btn-grad1 {
+  border: 1px solid rgba(255, 255, 255, 0.717);
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.731);
+  text-align: center;
+  padding: 3px;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;            
+  display: block;
+  border-radius: 5px;
+}
+
+.btn-grad1:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #fff;
+  text-decoration: none;
+}              
+
+@media (max-width: 576px){
+  .Main-body{
+    min-height: 94vh;
+  }
+  .todoList-container{
+  width: 370px;
+  height: 650px;
+  }
+  .tasks {
+  max-height: 465px;
+}
+}
